@@ -1,0 +1,61 @@
+.controls {
+  margin-top: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  width: clamp(320px, 86vw, 1024px);
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 18px;
+  padding: 16px 22px;
+  box-shadow: 0 20px 60px rgba(9, 72, 166, 0.18);
+  border: 1px solid rgba(9, 72, 166, 0.12);
+}
+
+.navButton {
+  appearance: none;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0b1f33;
+  background: linear-gradient(120deg, rgba(9, 72, 166, 0.16), rgba(9, 72, 166, 0.08));
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.navButton:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(9, 72, 166, 0.22);
+}
+
+.navButton:disabled {
+  opacity: 0.4;
+  cursor: default;
+  box-shadow: none;
+}
+
+.status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  color: #123456;
+}
+
+.status span:last-child {
+  font-size: 0.9rem;
+  color: rgba(18, 52, 86, 0.72);
+}
+
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .navButton {
+    width: 100%;
+  }
+}
